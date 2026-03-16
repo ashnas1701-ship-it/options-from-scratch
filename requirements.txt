@@ -1,0 +1,3 @@
+# No external dependencies required.
+# Uses Python standard library only: math, random, argparse, time.
+# Tested on Python 3.8+
